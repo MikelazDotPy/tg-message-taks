@@ -1,0 +1,20 @@
+[telegram]
+api_id = 0
+api_hash = ""
+phone = ""
+
+[[tasks]]
+id = "reminder"
+enabled = false
+chat_id = -1001234567890
+# topic_id = 42
+message = "Напоминаю про встречу."
+every = "1d"
+send_on_start = false
+
+[[tasks]]
+id = "check-in"
+enabled = false
+chat_id = 123456789
+message = "Напоминаю про задачу."
+every = "6h"

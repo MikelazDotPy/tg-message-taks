@@ -1,0 +1,14 @@
+[Unit]
+Description=TG Message Task
+
+[Service]
+Type=exec
+ExecStart="%Y/.venv/bin/python" "%Y/tg_message_task.py" run
+Restart=on-failure
+RestartSec=30s
+RestartPreventExitStatus=2
+TimeoutStopSec=15s
+UMask=0077
+
+[Install]
+WantedBy=default.target
